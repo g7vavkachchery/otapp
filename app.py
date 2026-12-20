@@ -535,7 +535,7 @@ if not df_calc.empty:
             page = doc[0]
 
             # 1. Header fields (auto-fit width)
-            insert_fitted_point(page, fitz.Point(185, 100), name, max_width=240, fontsize=10 if False else 10)
+            insert_fitted_point(page, fitz.Point(185, 100), name, max_width=240, max_fontsize=10.0)
             insert_fitted_point(page, fitz.Point(475, 119), designation, max_width=130)
             insert_fitted_point(page, fitz.Point(185, 135), place_of_work, max_width=240)
             insert_fitted_point(page, fitz.Point(448, 155), pay_unit, max_width=155)
